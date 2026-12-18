@@ -3,7 +3,7 @@
 A simple website that provides tutorials and resources for popular cybersecurity tools.
 
 ## 🌐 Live Website
-👉 https://github.com/ArtifactShruti/Cyber-Tools-Hub.git
+👉 https://cybershru.github.io/Cyber-Tools-Hub/
 
 ## 📌 Features
 - Dark hacker-themed UI
@@ -20,7 +20,7 @@ A simple website that provides tutorials and resources for popular cybersecurity
 - Maltego
 
 ## 📂 Project Structure
-cyber-tools-hub/ │── index.html │── tutorial.html │── images/
+cyber-tools-hub/ │── index.html │── tools_tutorial.html │── images/
 ## 🚀 How to Use
 1. Open the website  
 2. Click on any tool  
